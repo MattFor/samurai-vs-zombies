@@ -2,6 +2,9 @@
 
 [![CI](https://github.com/MattFor/samurai-vs-zombies/actions/workflows/ci.yml/badge.svg)](https://github.com/MattFor/samurai-vs-zombies/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![|](https://img.shields.io/badge/-6e7681?style=flat)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white)](https://discord.gg/T2yNra8A9x)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/mattfor)
 
 Launcher and save sync for the community builds of Samurai vs Zombies Defense 1 and 2 on Linux and Android.
 
