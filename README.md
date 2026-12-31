@@ -1,11 +1,11 @@
-# Samurai vs Zombies Tools
+# Samurai vs Zombies
 
-[![CI](https://github.com/MattFor/samurai-vs-zombies-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/MattFor/samurai-vs-zombies-tools/actions/workflows/ci.yml)
+[![CI](https://github.com/MattFor/samurai-vs-zombies/actions/workflows/ci.yml/badge.svg)](https://github.com/MattFor/samurai-vs-zombies/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Launcher and save sync for the community builds of Samurai vs Zombies Defense 1 and 2 on Linux and Android.
 
-![Four game windows: the title screen of Samurai vs Zombies Defense, the shop of its Rebalanced mod, a fight on Hard in its Extra mod, and a katana slash in Samurai vs Zombies Defense 2](docs/images/samurai-vs-zombies-tools.png)
+![Four game windows: the title screen of Samurai vs Zombies Defense, the shop of its Rebalanced mod, a fight on Hard in its Extra mod, and a katana slash in Samurai vs Zombies Defense 2](docs/images/samurai-vs-zombies.png)
 
 ## Features
 
@@ -31,8 +31,8 @@ Launcher and save sync for the community builds of Samurai vs Zombies Defense 1 
 ## Install
 
 ```sh
-git clone https://github.com/MattFor/samurai-vs-zombies-tools
-cd samurai-vs-zombies-tools
+git clone https://github.com/MattFor/samurai-vs-zombies
+cd samurai-vs-zombies
 ./install
 ```
 

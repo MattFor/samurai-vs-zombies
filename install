@@ -22,7 +22,7 @@ esac
 ENTRIES="svz-1 svz-2 svz-extra svz-rebalanced"
 
 entry() { # entry FILE NAME COMMAND ICON
-    printf '[Desktop Entry]\nType=Application\nName=%s\nExec=%s\nIcon=%s\nTerminal=false\nCategories=Game;\n' \
+    printf '[Desktop Entry]\nType=Application\nName=%s\nExec=%s\nIcon=%s\nTerminal=false\nCategories=Game;ActionGame;\n' \
         "$2" "$3" "$4" >"$APPS/$1.desktop"
 }
 
