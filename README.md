@@ -8,7 +8,7 @@
 
 Launcher and save sync for the community builds of Samurai vs Zombies Defense 1 and 2 on Linux and Android.
 
-![Four game windows: the title screen of Samurai vs Zombies Defense, the shop of its Rebalanced mod, a fight on Hard in its Extra mod, and a katana slash in Samurai vs Zombies Defense 2](docs/images/samurai-vs-zombies.png)
+![Samurai vs Zombies Defense 2, started with svz: the samurai holds the sacred gate against a wave of zombies and wins](docs/images/sacred-gate.webp)
 
 ## Features
 
